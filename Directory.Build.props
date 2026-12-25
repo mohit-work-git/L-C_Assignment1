@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- This environment's Git repository uses extensions the SDK Git task cannot read. -->
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+  </PropertyGroup>
+</Project>
